@@ -1,4 +1,4 @@
-# CV_assignment
+# Basket Ball Scoring System
 
 use this command below on terminal
 
