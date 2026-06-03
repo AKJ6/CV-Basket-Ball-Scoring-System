@@ -1,4 +1,4 @@
-# Basket Ball scoring System
+# Basket Ball Scoring System
 
 use this command below on terminal
 
